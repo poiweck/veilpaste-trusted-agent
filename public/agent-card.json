@@ -1,0 +1,69 @@
+{
+  "name": "MindAxis Trusted Agent Demo",
+  "description": "Accountable AI agent demo with Verified by Concordium badge on CIS-8004 Agent Registry (Encode Club x Concordium Trusted Agents Hackathon).",
+  "url": "https://craft.mindaxis.me/agent-card/agent-card.json",
+  "version": "0.1.0",
+  "defaultInputModes": [
+    "text/markdown",
+    "application/json"
+  ],
+  "defaultOutputModes": [
+    "text/markdown",
+    "application/json"
+  ],
+  "authentication": {
+    "schemes": []
+  },
+  "skills": [
+    {
+      "id": "verify-trust",
+      "name": "Verify Agent Trust",
+      "description": "Demonstrates an accountable AI agent anchored to a verified Concordium identity via CIS-8004.",
+      "tags": [
+        "concordium",
+        "cis-8004",
+        "a2a",
+        "erc-8004"
+      ]
+    }
+  ],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "extensions": [
+      {
+        "uri": "https://docs.concordium.com/a2a-extensions/concordium-badge/v1",
+        "description": "Verified by Concordium badge — on-chain agent identity in a CIS-8004 registry",
+        "required": false,
+        "params": {
+          "tokenAddress": "ccd:4221332d34e1694168c2a0c0b3fd0f27/cis-2:JyP9Vc2W6ksNXYvrWWFFg",
+          "owner": {
+            "account": "ccd:4221332d34e1694168c2a0c0b3fd0f27:34osA6yCUSBACYc2kE1Th3xSrTVVxA9TF76Y9S1gQ37U43Hm7H"
+          },
+          "agentWallet": "ccd:4221332d34e1694168c2a0c0b3fd0f27:34osA6yCUSBACYc2kE1Th3xSrTVVxA9TF76Y9S1gQ37U43Hm7H",
+          "contracts": {
+            "cis8004": "ccd:4221332d34e1694168c2a0c0b3fd0f27:12802.0",
+            "cis8": "ccd:4221332d34e1694168c2a0c0b3fd0f27:12801.0"
+          },
+          "verify": "Resolve tokenAddress via CIS-8004 agent_of; confirm owner + status=Active + card SHA-256 == metadata_hash.",
+          "verification": {
+            "service": "Concordium Agent Registry",
+            "verifyUrl": "https://agent-registry-mcp.concordium.com/v1/badge-check/JyP9Vc2W6ksNXYvrWWFFg",
+            "mcp": "https://agent-registry-mcp.concordium.com/mcp",
+            "docs": "https://docs.concordium.com/en/mainnet/technical-reference/agent-registry/concordium-badge.html"
+          }
+        }
+      }
+    ]
+  },
+  "provider": {
+    "organization": "MindAxis Craft",
+    "url": "https://craft.mindaxis.me"
+  },
+  "registrations": [
+    {
+      "agentId": 1627,
+      "agentRegistry": "ccd:4221332d34e1694168c2a0c0b3fd0f27:12802.0"
+    }
+  ]
+}
