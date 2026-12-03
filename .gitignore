@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+*.tsbuildinfo
+
+# Environment & secrets (NEVER commit)
+.env
+.env.*
+!.env.example
+.secrets/
+*.export
+*.key
+*.pem
+*seed*
+*wallet*.json
+
+# Generated runtime artifacts (keep .gitkeep)
+public/.well-known/agent-card.json
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
